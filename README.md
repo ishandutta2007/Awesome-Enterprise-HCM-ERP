@@ -42,65 +42,20 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
+Sorted by company size (annual revenue, descending).
 
-
-- **[Oracle PeopleSoft & Oracle Fusion Cloud HCM](https://oracle.com)**  
-
-  Enterprise-scale Human Capital Management and ERP suite managing global HR, complex payroll, benefits administration, talent management, and financial operations for large organizations.
-
-
-
-- **[Workday HCM & Financial Management](https://workday.com)**  
-
-  Cloud-native enterprise HCM and ERP platform uniting global human resources, payroll, workforce planning, talent acquisition, and object-based financial management in a single system.
-
-
-
-- **[SAP SuccessFactors & SAP S/4HANA](https://sap.com)**  
-
-  Global enterprise HCM and ERP suite offering Core HR, localized payroll across 100+ countries, talent management, people analytics, and deep integration with SAP S/4HANA ERP.
-
-
-
-- **[ADP Workforce Now](https://adp.com)**  
-
-  All-in-one cloud HR, payroll, tax compliance, benefits, and talent management platform serving mid-sized to enterprise organizations with automated statutory filings.
-
-
-
-- **[UKG Pro](https://ukg.com)**  
-
-  Enterprise HCM and workforce management suite renowned for complex time-and-attendance scheduling, global payroll, HR service delivery, and employee sentiment analytics.
-
-
-
-- **[Dayforce (formerly Ceridian)](https://dayforce.com)**  
-
-  Unified cloud HCM platform powered by a single continuous-calculation engine combining HR, real-time payroll, benefits, workforce scheduling, and talent management.
-
-
-
-- **[ServiceNow HR Service Delivery (HRSD)](https://servicenow.com)**  
-
-  Enterprise employee experience and HR case management layer streamlining cross-departmental onboarding, lifecycle events, knowledge bases, and automated HR workflows.
-
-
-
-- **[Rippling](https://rippling.com)**  
-
-  Unified Workforce Management platform connecting HRIS, global payroll, benefits, IT device/app provisioning (Supergroups), and corporate spend management on a single employee graph.
-
-
-
-- **[BambooHR](https://bamboohr.com)**  
-
-  Popular cloud HRIS platform designed for growing organizations featuring employee records, Applicant Tracking System (ATS), onboarding checklists, time-off tracking, and performance reviews.
-
-
-
-- **[HiBob (Bob)](https://hibob.com)**  
-
-  Modern, people-first cloud HRIS built for hybrid and global companies offering dynamic org charts, compensation cycles, surveys, time tracking, and payroll hub integrations.
+| Product | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Oracle PeopleSoft & Oracle Fusion Cloud HCM](https://oracle.com)** | Enterprise-scale Human Capital Management and ERP suite managing global HR, complex payroll, benefits administration, talent management, and financial operations for large organizations. | Starts at **$15.00/employee/month** (Core Fusion Cloud HCM base list price; Talent Management from $10+/employee/month; multi-year enterprise minimums apply). | **0-day SaaS trial** (no self-service trial for Fusion Cloud HCM; sales-led demo only). *Note: Oracle Cloud Free Tier ($300 credit for 30 days + Always Free) applies only to OCI infrastructure, not HCM SaaS.* | **$67.4B** annual revenue (FY2026) |
+| **[SAP SuccessFactors & SAP S/4HANA](https://sap.com)** | Global enterprise HCM and ERP suite offering Core HR, localized payroll across 100+ countries, talent management, people analytics, and deep integration with SAP S/4HANA ERP. | Starts at **$6–$8/user/month** (individual modules from $6/user/month; core HR baseline estimates $8–$18/user/month, scaling to $38+ PEPM). | **30-day free trial** (shared pre-configured cloud tenant with sample data, desktop/laptop access only, no admin customization or Joule AI). | **$45.77B** TTM revenue (Q3 2026; FY2025: €36.80B) |
+| **[ADP Workforce Now](https://adp.com)** | All-in-one cloud HR, payroll, tax compliance, benefits, and talent management platform serving mid-sized to enterprise organizations with automated statutory filings. | Starts at **$23–$30/employee/month** (core mid-market platform for 50+ employees; managed services $30–$50+ PEPM; 10%–20% setup fee). | **0-day free trial** (no free tier or self-service trial; custom sales demo only). | **$21.95B** annual revenue (FY2026) |
+| **[ServiceNow HR Service Delivery (HRSD)](https://servicenow.com)** | Enterprise employee experience and HR case management layer streamlining cross-departmental onboarding, lifecycle events, knowledge bases, and automated HR workflows. | Starts at **$9–$20+/HR fulfiller/month** (public-sector/benchmark baseline for HRSD Standard/Pro; employee requesters typically included). | **0-day free trial** (no free tier or self-service trial; live custom demo / PoC via sales only). | **$15.43B** TTM revenue (Q3 2026; FY2025: $13.28B) |
+| **[Workday HCM & Financial Management](https://workday.com)** | Cloud-native enterprise HCM and ERP platform uniting global human resources, payroll, workforce planning, talent acquisition, and object-based financial management in a single system. | Starts at **$14–$42+/employee/month** (PEPM for core HCM depending on headcount and modules; multi-year enterprise contracts). | **0-day core HCM trial** (sales-led demo only; occasional 30-day promotional trial for peripheral *Workday Adaptive Planning* only). | **$9.55B** annual revenue (FY2026) |
+| **[UKG Pro](https://ukg.com)** | Enterprise HCM and workforce management suite renowned for complex time-and-attendance scheduling, global payroll, HR service delivery, and employee sentiment analytics. | Starts at **$27–$41/employee/month** (standard enterprise core HR, payroll & talent; WFM add-ons $32–$41+ PEPM). | **0-day free trial** (no free tier or self-service sandbox; sales-guided demo/ROI tour only). | **~$4.7B** est. annual revenue (private; $3.6B–$4.7B+ range) |
+| **[Dayforce (formerly Ceridian)](https://dayforce.com)** | Unified cloud HCM platform powered by a single continuous-calculation engine combining HR, real-time payroll, benefits, workforce scheduling, and talent management. | Starts at **$22–$31/employee/month** (base suite PEPM plus base platform fee and one-time implementation fee). | **0-day free trial** (no free tier or self-service trial; sales-led demo only). | **~$2.1B** est. annual revenue (2026; FY2025 TTM: $1.89B) |
+| **[Rippling](https://rippling.com)** | Unified Workforce Management platform connecting HRIS, global payroll, benefits, IT device/app provisioning (Supergroups), and corporate spend management on a single employee graph. | Starts at **$8/employee/month** (plus monthly base platform fee; modular add-ons priced separately). | **0-day standard trial** (demos only; eligible VC-backed startups can access a **6-month free** promotional program). | **$1.0B+** ARR (2026; **$16.8B** valuation) |
+| **[BambooHR](https://bamboohr.com)** | Popular cloud HRIS platform designed for growing organizations featuring employee records, Applicant Tracking System (ATS), onboarding checklists, time-off tracking, and performance reviews. | Starts at **$10/employee/month** (Core plan for 25+ employees; flat **$250/month** for ≤25 employees; Pro from $17 PEPM, Elite from $25 PEPM). | **7-day free trial** (full platform interface access after signup/demo request; no free forever tier). | **~$590M** est. ARR (private; **~$1.9B** est. valuation) |
+| **[HiBob (Bob)](https://hibob.com)** | Modern, people-first cloud HRIS built for hybrid and global companies offering dynamic org charts, compensation cycles, surveys, time tracking, and payroll hub integrations. | Starts at **$8–$15/employee/month** (basic Core HR; mid-market full suites average $16–$25 PEPM; $3,000+ onboarding fee). | **0-day free trial** (no free tier or self-service trial; live guided demo only). | **$400M+** ARR (2026; **$3.2B** valuation) |
 
 
 
